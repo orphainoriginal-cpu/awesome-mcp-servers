@@ -237,6 +237,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://pragmar.com/media/static/images/mcp-server-webcrawl/favicon.png" height="14" /> [mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) - Advanced search and retrieval for web crawler data. Supports WARC, wget, Katana, SiteOne, and InterroBot crawlers.
 
 <br />
+- <img src="https://agent-core-m4wc52nfaq-ey.a.run.app/app-icon.svg" height="14"/> [AgentCore](https://github.com/orphainoriginal-cpu/agentcore-mcp-apify) - 30 live pay-per-call AI agent tools (Web-to-Markdown, DNS/SSL/EU BFSG WCAG audits, DeFi yields, Polymarket, Crypto OHLC, SEC EDGAR & All-in-One Dossiers) via Streamable HTTP MCP & multi-chain x402.
+
 
 ## 🗺️ <a name="location-services"></a>Location Services
 
